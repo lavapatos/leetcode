@@ -1,8 +1,7 @@
 class Solution {
 public:
     int findNonMinOrMax(vector<int>& nums) {
-        int n = nums.size();
-        if (n < 3) {return -1;}
+        if (nums.size() < 3) {return -1;}
         int max = 0;
         int min = 101;
 

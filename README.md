@@ -55,7 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/lavapatos/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/lavapatos/leetcode/tree/main/0169-majority-element/) | Easy |
 | [0200-number-of-islands](https://github.com/lavapatos/leetcode/tree/main/0200-number-of-islands/) | Medium |
-| [0215-kth-largest-element-in-an-array](https://github.com/lavapatos/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0215-kth-largest-element-in-an-array](https://github.com/lavapatos/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/lavapatos/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/lavapatos/leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/lavapatos/leetcode/tree/main/0303-range-sum-query-immutable/) | Easy |
@@ -125,7 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/lavapatos/leetcode/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/lavapatos/leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/lavapatos/leetcode/tree/main/0169-majority-element/) | Easy |
-| [0215-kth-largest-element-in-an-array](https://github.com/lavapatos/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0215-kth-largest-element-in-an-array](https://github.com/lavapatos/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/lavapatos/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/lavapatos/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/lavapatos/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -190,7 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/lavapatos/leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/lavapatos/leetcode/tree/main/0169-majority-element/) | Easy |
 | [0190-reverse-bits](https://github.com/lavapatos/leetcode/tree/master/0190-reverse-bits) |
-| [0215-kth-largest-element-in-an-array](https://github.com/lavapatos/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0215-kth-largest-element-in-an-array](https://github.com/lavapatos/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/lavapatos/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Memoization
 |  |
@@ -218,7 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
-| [0215-kth-largest-element-in-an-array](https://github.com/lavapatos/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0215-kth-largest-element-in-an-array](https://github.com/lavapatos/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/lavapatos/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Bucket Sort
 |  |
@@ -227,7 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quickselect
 |  |
 | ------- |
-| [0215-kth-largest-element-in-an-array](https://github.com/lavapatos/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0215-kth-largest-element-in-an-array](https://github.com/lavapatos/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/lavapatos/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Union-Find
 |  |

@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/lavapatos/leetcode/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/lavapatos/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/lavapatos/leetcode/tree/main/0290-word-pattern/) | Easy |
+| [0848-shifting-letters](https://github.com/lavapatos/leetcode/tree/main/0848-shifting-letters/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/lavapatos/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/lavapatos/leetcode/tree/master/1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [3194-find-words-containing-character](https://github.com/lavapatos/leetcode/tree/master/3194-find-words-containing-character) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/lavapatos/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0704-binary-search](https://github.com/lavapatos/leetcode/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/lavapatos/leetcode/tree/master/0733-flood-fill) |
+| [0848-shifting-letters](https://github.com/lavapatos/leetcode/tree/main/0848-shifting-letters/) | Medium |
 | [1018-binary-prefix-divisible-by-5](https://github.com/lavapatos/leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1441-build-an-array-with-stack-operations](https://github.com/lavapatos/leetcode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1813-maximum-erasure-value](https://github.com/lavapatos/leetcode/tree/master/1813-maximum-erasure-value) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/lavapatos/leetcode/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0848-shifting-letters](https://github.com/lavapatos/leetcode/tree/main/0848-shifting-letters/) | Medium |
 | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/lavapatos/leetcode/tree/master/1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 ## Two Pointers
 | Problem Name | Difficulty |

@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/lavapatos/leetcode/tree/master/0733-flood-fill) |
 | [0848-shifting-letters](https://github.com/lavapatos/leetcode/tree/main/0848-shifting-letters/) | Medium |
 | [1018-binary-prefix-divisible-by-5](https://github.com/lavapatos/leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
+| [1402-reducing-dishes](https://github.com/lavapatos/leetcode/tree/master/1402-reducing-dishes) |
 | [1441-build-an-array-with-stack-operations](https://github.com/lavapatos/leetcode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1813-maximum-erasure-value](https://github.com/lavapatos/leetcode/tree/master/1813-maximum-erasure-value) |
 | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/lavapatos/leetcode/tree/master/1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/lavapatos/leetcode/tree/master/0011-container-with-most-water) |
+| [1402-reducing-dishes](https://github.com/lavapatos/leetcode/tree/master/1402-reducing-dishes) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/lavapatos/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/lavapatos/leetcode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 ## Sorting
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/lavapatos/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/lavapatos/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0414-third-maximum-number](https://github.com/lavapatos/leetcode/tree/main/0414-third-maximum-number/) | Easy |
+| [1402-reducing-dishes](https://github.com/lavapatos/leetcode/tree/master/1402-reducing-dishes) |
 | [2733-neither-minimum-nor-maximum](https://github.com/lavapatos/leetcode/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/lavapatos/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## String Matching
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/lavapatos/leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/lavapatos/leetcode/tree/master/0070-climbing-stairs) |
 | [0322-coin-change](https://github.com/lavapatos/leetcode/tree/master/0322-coin-change) |
+| [1402-reducing-dishes](https://github.com/lavapatos/leetcode/tree/master/1402-reducing-dishes) |
 | [3490-find-the-maximum-length-of-valid-subsequence-i](https://github.com/lavapatos/leetcode/tree/master/3490-find-the-maximum-length-of-valid-subsequence-i) |
 ## Binary Search
 |  |

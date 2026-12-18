@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/lavapatos/leetcode/tree/master/0070-climbing-stairs) |
+| [0788-rotated-digits](https://github.com/lavapatos/leetcode/tree/main/0788-rotated-digits/) | Medium |
 | [1642-water-bottles](https://github.com/lavapatos/leetcode/tree/master/1642-water-bottles) |
 | [2903-insert-greatest-common-divisors-in-linked-list](https://github.com/lavapatos/leetcode/tree/master/2903-insert-greatest-common-divisors-in-linked-list) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/lavapatos/leetcode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/lavapatos/leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/lavapatos/leetcode/tree/master/0070-climbing-stairs) |
 | [0322-coin-change](https://github.com/lavapatos/leetcode/tree/master/0322-coin-change) |
+| [0788-rotated-digits](https://github.com/lavapatos/leetcode/tree/main/0788-rotated-digits/) | Medium |
 | [1402-reducing-dishes](https://github.com/lavapatos/leetcode/tree/master/1402-reducing-dishes) |
 | [3490-find-the-maximum-length-of-valid-subsequence-i](https://github.com/lavapatos/leetcode/tree/master/3490-find-the-maximum-length-of-valid-subsequence-i) |
 ## Binary Search

@@ -5,11 +5,7 @@ public:
         for (auto n : nums) {
             if (n > mx) {mx = n;}
         }
-        int ans = 0;
-        int count = k;
-        while (k--) {
-            ans += mx+count-k-1;
-        }
-        return ans;
+        
+        return mx*k + k*k - k*(k-1)/2 - k;
     }
 };

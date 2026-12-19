@@ -267,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/lavapatos/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/lavapatos/leetcode/tree/main/0112-path-sum/) | Easy |
 | [0200-number-of-islands](https://github.com/lavapatos/leetcode/tree/main/0200-number-of-islands/) | Medium |
+| [0226-invert-binary-tree](https://github.com/lavapatos/leetcode/tree/master/0226-invert-binary-tree) |
 | [0695-max-area-of-island](https://github.com/lavapatos/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/lavapatos/leetcode/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/lavapatos/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/lavapatos/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/lavapatos/leetcode/tree/main/0112-path-sum/) | Easy |
 | [0200-number-of-islands](https://github.com/lavapatos/leetcode/tree/main/0200-number-of-islands/) | Medium |
+| [0226-invert-binary-tree](https://github.com/lavapatos/leetcode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/lavapatos/leetcode/tree/master/0322-coin-change) |
 | [0695-max-area-of-island](https://github.com/lavapatos/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/lavapatos/leetcode/tree/master/0733-flood-fill) |
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/lavapatos/leetcode/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/lavapatos/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/lavapatos/leetcode/tree/main/0112-path-sum/) | Easy |
+| [0226-invert-binary-tree](https://github.com/lavapatos/leetcode/tree/master/0226-invert-binary-tree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/lavapatos/leetcode/tree/main/2331-evaluate-boolean-binary-tree/) | Easy |
 ## Binary Tree
 |  |
@@ -302,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/lavapatos/leetcode/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/lavapatos/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/lavapatos/leetcode/tree/main/0112-path-sum/) | Easy |
+| [0226-invert-binary-tree](https://github.com/lavapatos/leetcode/tree/master/0226-invert-binary-tree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/lavapatos/leetcode/tree/main/2331-evaluate-boolean-binary-tree/) | Easy |
 ## Knapsack Problem
 |  |

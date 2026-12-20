@@ -1,10 +1,10 @@
 class Solution {
 public:
     int findNumbers(vector<int>& nums) {
-        int resp = 0;
-        for (auto n: nums) {
-            resp += (to_string(n).size() % 2 == 0);
+        int ans = 0;
+        for (auto n : nums) {
+            if (int(floor(log10(n))+1) % 2 == 0) {ans++;}
         }
-        return resp;
+        return ans;
     }
 };

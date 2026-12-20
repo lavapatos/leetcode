@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/lavapatos/leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/lavapatos/leetcode/tree/master/0070-climbing-stairs) |
 | [0788-rotated-digits](https://github.com/lavapatos/leetcode/tree/main/0788-rotated-digits/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/lavapatos/leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/lavapatos/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/lavapatos/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/lavapatos/leetcode/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/lavapatos/leetcode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/lavapatos/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/lavapatos/leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/lavapatos/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |

@@ -1,11 +1,13 @@
 class Solution(object):
     def majorityElement(self, nums):
-        check = {}
-        for n in nums:
-            if n in check:
-                check[n] += 1
+        m = 0
+        c = 0
+        for x in nums:
+            if c == 0:
+                m = x
+                c = 1
+            elif m == x:
+                c += 1
             else:
-                check[n] = 1
-        return max(check, key=check.get)
-
-        
+                c -= 1
+        return m   

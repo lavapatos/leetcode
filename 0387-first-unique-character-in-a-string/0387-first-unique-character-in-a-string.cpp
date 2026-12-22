@@ -1,18 +1,18 @@
 class Solution {
 public:
     int firstUniqChar(string s) {
-        map <char,int> m;
+        if (s.size() < 2) {return 0;}
+        map<char,int> check;
+
+        for (auto c : s) {
+            if (check.find(c) != check.end()) {check[c]++;}
+            else {check[c] = 1;}
+        }
+
         for (int i = 0; i < s.size(); i++) {
-            if (m.find(s[i]) != m.end()) {m.find(s[i])->second = -1;}
-            else {m.insert({s[i],i});}
+            if (check[s[i]] == 1) {return i;}
         }
-        int min = s.size()+1;
-        map <char,int> :: iterator rec = m.begin();
-        while (rec != m.end()) {
-            if (rec->second < min && rec->second != -1) {min = rec->second;}
-            rec++;
-        }
-        if (min == s.size()+1) {return -1;}
-        return min;
+
+        return -1;
     }
 };

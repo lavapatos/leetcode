@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/lavapatos/leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0709-to-lower-case](https://github.com/lavapatos/leetcode/tree/master/0709-to-lower-case) |
 | [0848-shifting-letters](https://github.com/lavapatos/leetcode/tree/main/0848-shifting-letters/) | Medium |
+| [1768-merge-strings-alternately](https://github.com/lavapatos/leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/lavapatos/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/lavapatos/leetcode/tree/master/1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [3194-find-words-containing-character](https://github.com/lavapatos/leetcode/tree/master/3194-find-words-containing-character) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/lavapatos/leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/lavapatos/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/lavapatos/leetcode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/lavapatos/leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/lavapatos/leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Greedy
 | Problem Name | Difficulty |

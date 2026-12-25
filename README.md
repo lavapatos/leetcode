@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/lavapatos/leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/lavapatos/leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/lavapatos/leetcode/tree/main/0189-rotate-array/) | Medium |
+| [0319-bulb-switcher](https://github.com/lavapatos/leetcode/tree/master/0319-bulb-switcher) |
 | [0788-rotated-digits](https://github.com/lavapatos/leetcode/tree/main/0788-rotated-digits/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/lavapatos/leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1642-water-bottles](https://github.com/lavapatos/leetcode/tree/master/1642-water-bottles) |
@@ -395,4 +396,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/lavapatos/leetcode/tree/main/0046-permutations/) | Medium |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/lavapatos/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

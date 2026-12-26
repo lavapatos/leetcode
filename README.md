@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/lavapatos/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2048-build-array-from-permutation](https://github.com/lavapatos/leetcode/tree/master/2048-build-array-from-permutation) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/lavapatos/leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2187-minimum-time-to-complete-trips](https://github.com/lavapatos/leetcode/tree/master/2187-minimum-time-to-complete-trips) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/lavapatos/leetcode/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/lavapatos/leetcode/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/lavapatos/leetcode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/lavapatos/leetcode/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/lavapatos/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/lavapatos/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [2187-minimum-time-to-complete-trips](https://github.com/lavapatos/leetcode/tree/master/2187-minimum-time-to-complete-trips) |
 ## Stack
 |  |
 | ------- |

@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/lavapatos/leetcode/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/lavapatos/leetcode/tree/master/0733-flood-fill) |
 | [0848-shifting-letters](https://github.com/lavapatos/leetcode/tree/main/0848-shifting-letters/) | Medium |
+| [0875-koko-eating-bananas](https://github.com/lavapatos/leetcode/tree/master/0875-koko-eating-bananas) |
 | [0905-sort-array-by-parity](https://github.com/lavapatos/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/lavapatos/leetcode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/lavapatos/leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/lavapatos/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/lavapatos/leetcode/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/lavapatos/leetcode/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/lavapatos/leetcode/tree/master/0875-koko-eating-bananas) |
 ## Stack
 |  |
 | ------- |

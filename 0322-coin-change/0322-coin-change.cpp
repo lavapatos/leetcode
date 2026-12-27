@@ -1,20 +1,19 @@
 class Solution {
 public:
     int coinChange(vector<int>& coins, int amount) {
-        
-        vector<int> dp;
-        dp.push_back(0);
+        if (!amount) {return 0;}
+        vector<int>dp(amount+1, amount + 1);
+        dp[0] = 0;
 
         for (int i = 1; i <= amount; i++) {
-            int minSum = amount+2;
             for (auto c : coins) {
-                if (i >= c) {minSum = min(minSum, dp[i-c]+1);}
+                if (c <= i) {
+                    dp[i] = min(dp[i],dp[i-c]+1);
+                }
             }
-            dp.push_back(minSum);
         }
 
-        for (auto b : dp) {cout<<b<<endl;}
-        return ((dp[amount] == amount+2) ? -1 : dp[amount]);
-        
+
+        return dp[amount]*(dp[amount]!=amount+1) - (dp[amount]==amount+1);
     }
 };

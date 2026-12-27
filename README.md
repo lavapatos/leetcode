@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2048-build-array-from-permutation](https://github.com/lavapatos/leetcode/tree/master/2048-build-array-from-permutation) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/lavapatos/leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2187-minimum-time-to-complete-trips](https://github.com/lavapatos/leetcode/tree/master/2187-minimum-time-to-complete-trips) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/lavapatos/leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/lavapatos/leetcode/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/lavapatos/leetcode/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/lavapatos/leetcode/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/lavapatos/leetcode/tree/master/1929-concatenation-of-array) |
 | [2048-build-array-from-permutation](https://github.com/lavapatos/leetcode/tree/master/2048-build-array-from-permutation) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/lavapatos/leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/lavapatos/leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/lavapatos/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/lavapatos/leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3894-traffic-signal-color](https://github.com/lavapatos/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/lavapatos/leetcode/tree/master/0011-container-with-most-water) |
 | [1402-reducing-dishes](https://github.com/lavapatos/leetcode/tree/master/1402-reducing-dishes) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/lavapatos/leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/lavapatos/leetcode/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/lavapatos/leetcode/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/lavapatos/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -207,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/lavapatos/leetcode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/lavapatos/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1402-reducing-dishes](https://github.com/lavapatos/leetcode/tree/master/1402-reducing-dishes) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/lavapatos/leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/lavapatos/leetcode/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/lavapatos/leetcode/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/lavapatos/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -278,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/lavapatos/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1813-maximum-erasure-value](https://github.com/lavapatos/leetcode/tree/master/1813-maximum-erasure-value) |
 | [2262-total-appeal-of-a-string](https://github.com/lavapatos/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/lavapatos/leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/lavapatos/leetcode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3668-restore-finishing-order](https://github.com/lavapatos/leetcode/tree/master/3668-restore-finishing-order) |
 ## Sliding Window
@@ -329,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/lavapatos/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/lavapatos/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/lavapatos/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/lavapatos/leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |

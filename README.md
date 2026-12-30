@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/lavapatos/leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/lavapatos/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/lavapatos/leetcode/tree/master/1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/lavapatos/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/lavapatos/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3194-find-words-containing-character](https://github.com/lavapatos/leetcode/tree/master/3194-find-words-containing-character) |
 | [3340-check-balanced-string](https://github.com/lavapatos/leetcode/tree/master/3340-check-balanced-string) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/lavapatos/leetcode/tree/master/1929-concatenation-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/lavapatos/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2048-build-array-from-permutation](https://github.com/lavapatos/leetcode/tree/master/2048-build-array-from-permutation) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/lavapatos/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/lavapatos/leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2187-minimum-time-to-complete-trips](https://github.com/lavapatos/leetcode/tree/master/2187-minimum-time-to-complete-trips) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/lavapatos/leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/lavapatos/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/lavapatos/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1813-maximum-erasure-value](https://github.com/lavapatos/leetcode/tree/master/1813-maximum-erasure-value) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/lavapatos/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/lavapatos/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/lavapatos/leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/lavapatos/leetcode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -328,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/lavapatos/leetcode/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/lavapatos/leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/lavapatos/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/lavapatos/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
